@@ -1,0 +1,1925 @@
+{
+  "edges": [
+    {
+      "confidence": "confirmed",
+      "from": "person:founder",
+      "id": "person:founder#owns#company:embed-ai",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/05-osint.md"
+        }
+      ],
+      "to": "company:embed-ai"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:managestrata",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "infra/07-infra.md"
+        }
+      ],
+      "to": "product:managestrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:searchstrata",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:searchstrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:sellornotsell",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:sellornotsell"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:composegtm",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:composegtm"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:artisthere",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:artisthere"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:dailyacademy",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:dailyacademy"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:quotesaver",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:quotesaver"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:oncallstrata",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:oncallstrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#owns#product:bookedup",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:bookedup"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:sean-jordan",
+      "id": "person:sean-jordan#founded#company:stratapress-co",
+      "rel": "founded",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "company:stratapress-co"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:paul-vanderzee",
+      "id": "person:paul-vanderzee#cofounded#company:stratapress-co",
+      "rel": "cofounded",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "company:stratapress-co"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:stratapress-co",
+      "id": "company:stratapress-co#owns#product:stratapress",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "product:stratapress"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:thomas-beattie",
+      "id": "person:thomas-beattie#leads#company:octoai",
+      "rel": "leads",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "company:octoai"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:octoai",
+      "id": "company:octoai#owns#product:eli-report",
+      "rel": "owns",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:eli-report"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:thomas-beattie",
+      "id": "person:thomas-beattie#affiliated_with#company:stratapress-co",
+      "rel": "affiliated_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "company:stratapress-co"
+    },
+    {
+      "confidence": "likely",
+      "from": "company:stratapress-co",
+      "id": "company:stratapress-co#invested_in#company:octoai",
+      "rel": "invested_in",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "company:octoai"
+    },
+    {
+      "confidence": "likely",
+      "from": "person:promo-acct",
+      "id": "person:promo-acct#likely_alt_of#person:founder",
+      "rel": "likely_alt_of",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/05-osint.md+osint/09-spider.md"
+        }
+      ],
+      "to": "person:founder"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:katharine-olson",
+      "id": "person:katharine-olson#affiliated_with#person:thomas-beattie",
+      "rel": "affiliated_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "person:thomas-beattie"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:tony-gioventu",
+      "id": "person:tony-gioventu#leads#company:choa",
+      "rel": "leads",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "company:choa"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:zack",
+      "id": "person:zack#operates#company:growth-agency",
+      "rel": "operates",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "MEMORY.md"
+        }
+      ],
+      "to": "company:growth-agency"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:growth-agency",
+      "id": "company:growth-agency#prospecting#product:managestrata",
+      "rel": "prospecting",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "MEMORY.md"
+        }
+      ],
+      "to": "product:managestrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:stratapress",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "product:stratapress"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:estrata",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:estrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:togondo",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:togondo"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:condo-control",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:condo-control"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:condocommunities",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:condocommunities"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:stratomat",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:stratomat"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:condo-manager",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:condo-manager"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#competes_with#product:neigbrs",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "product:neigbrs"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:searchstrata",
+      "id": "product:searchstrata#competes_with#product:eli-report",
+      "rel": "competes_with",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:eli-report"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:stratapress",
+      "id": "product:stratapress#threatens#product:managestrata",
+      "rel": "threatens",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "product:managestrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:eli-report",
+      "id": "product:eli-report#threatens#product:searchstrata",
+      "rel": "threatens",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:searchstrata"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:pricing-2-5x",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md+competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:pricing-2-5x"
+    },
+    {
+      "confidence": "plausible",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:margin-inversion",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "teardown/06-teardown.md"
+        }
+      ],
+      "to": "finding:margin-inversion"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:founder",
+      "id": "person:founder#has_finding#finding:partner-6mo",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/05-osint.md+osint/12-traction.md"
+        }
+      ],
+      "to": "finding:partner-6mo"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:founder",
+      "id": "person:founder#has_finding#finding:factory-cadence",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "finding:factory-cadence"
+    },
+    {
+      "confidence": "plausible",
+      "from": "product:searchstrata",
+      "id": "product:searchstrata#has_finding#finding:registry-asset",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "infra/07-infra.md+osint/10-legitimacy.md"
+        }
+      ],
+      "to": "finding:registry-asset"
+    },
+    {
+      "confidence": "speculative",
+      "from": "product:searchstrata",
+      "id": "product:searchstrata#has_finding#finding:registry-provenance-q",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/12-traction.md"
+        }
+      ],
+      "to": "finding:registry-provenance-q"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#has_finding#finding:no-trademarks",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/13-ip-corporate.md"
+        }
+      ],
+      "to": "finding:no-trademarks"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:zero-backlinks",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/13-ip-corporate.md"
+        }
+      ],
+      "to": "finding:zero-backlinks"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:login-sink",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "security/03-security.md"
+        }
+      ],
+      "to": "finding:login-sink"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:no-dmarc",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "security/03-security.md"
+        }
+      ],
+      "to": "finding:no-dmarc"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:weak-csp",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "security/03-security.md"
+        }
+      ],
+      "to": "finding:weak-csp"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:trust-gap",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "finding:trust-gap"
+    },
+    {
+      "confidence": "disputed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:collections-risk",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "teardown/06-teardown.md"
+        }
+      ],
+      "to": "finding:collections-risk"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:disclaimer-tension",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "teardown/06-teardown.md"
+        }
+      ],
+      "to": "finding:disclaimer-tension"
+    },
+    {
+      "confidence": "likely",
+      "from": "person:founder",
+      "id": "person:founder#has_finding#finding:alt-liability",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/05-osint.md+osint/09-spider.md"
+        }
+      ],
+      "to": "finding:alt-liability"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:traction-thin",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/10-legitimacy.md"
+        }
+      ],
+      "to": "finding:traction-thin"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:founder",
+      "id": "person:founder#has_finding#finding:honest-traction",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/10-legitimacy.md"
+        }
+      ],
+      "to": "finding:honest-traction"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:stratapress",
+      "id": "product:stratapress#has_finding#finding:stratapress-undercut",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:stratapress-undercut"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:two-front-war",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "finding:two-front-war"
+    },
+    {
+      "confidence": "unverified",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:doc-pain",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:doc-pain"
+    },
+    {
+      "confidence": "unverified",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:depreciation-deadline",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:depreciation-deadline"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:ai-no-moat",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "teardown/06-teardown.md+frontend/02-frontend-re.md"
+        }
+      ],
+      "to": "finding:ai-no-moat"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:embed-ai",
+      "id": "company:embed-ai#has_finding#finding:secondhand-domains",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "finding:secondhand-domains"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:founder",
+      "id": "person:founder#has_finding#finding:invisible-scene",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "finding:invisible-scene"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:pricing-pivot",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "infra/07-infra.md+osint/12-traction.md"
+        }
+      ],
+      "to": "finding:pricing-pivot"
+    },
+    {
+      "confidence": "unverified",
+      "from": "product:managestrata",
+      "id": "product:managestrata#has_finding#finding:us-edge-vs-ca-claim",
+      "rel": "has_finding",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "frontend/02-frontend-re.md"
+        }
+      ],
+      "to": "finding:us-edge-vs-ca-claim"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:partner-6mo",
+      "id": "finding:partner-6mo#supports#finding:honest-traction",
+      "rel": "supports",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/10-legitimacy.md"
+        }
+      ],
+      "to": "finding:honest-traction"
+    },
+    {
+      "confidence": "disputed",
+      "from": "finding:disclaimer-tension",
+      "id": "finding:disclaimer-tension#amplifies#finding:collections-risk",
+      "rel": "amplifies",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "teardown/06-teardown.md"
+        }
+      ],
+      "to": "finding:collections-risk"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:no-dmarc",
+      "id": "finding:no-dmarc#amplifies#finding:login-sink",
+      "rel": "amplifies",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "security/03-security.md"
+        }
+      ],
+      "to": "finding:login-sink"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:weak-csp",
+      "id": "finding:weak-csp#amplifies#finding:login-sink",
+      "rel": "amplifies",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "security/03-security.md"
+        }
+      ],
+      "to": "finding:login-sink"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:stratapress-undercut",
+      "id": "finding:stratapress-undercut#evidences#finding:pricing-2-5x",
+      "rel": "evidences",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:pricing-2-5x"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:two-front-war",
+      "id": "finding:two-front-war#includes#finding:stratapress-undercut",
+      "rel": "includes",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md+competition/11-voc-intel.md"
+        }
+      ],
+      "to": "finding:stratapress-undercut"
+    },
+    {
+      "confidence": "speculative",
+      "from": "finding:registry-provenance-q",
+      "id": "finding:registry-provenance-q#questions#finding:registry-asset",
+      "rel": "questions",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/12-traction.md"
+        }
+      ],
+      "to": "finding:registry-asset"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:seo-content",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:seo-content"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:referrals",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:referrals"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:founder-outbound",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:founder-outbound"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:choa",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:choa"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:manager-partnerships",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:manager-partnerships"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:direct-mail",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:direct-mail"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#acquires_via#channel:paid-search",
+      "rel": "acquires_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md"
+        }
+      ],
+      "to": "channel:paid-search"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:doc-pain",
+      "id": "finding:doc-pain#suggests#channel:seo-content",
+      "rel": "suggests",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "channel:seo-content"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "finding:trust-gap",
+      "id": "finding:trust-gap#suggests#channel:choa",
+      "rel": "suggests",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "feedback/04-feedback.md+competition/11-voc-intel.md"
+        }
+      ],
+      "to": "channel:choa"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:choa",
+      "id": "company:choa#offers#contact_point:choa-membership",
+      "rel": "offers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:choa-membership"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:choa",
+      "id": "company:choa#offers#contact_point:choa-journal",
+      "rel": "offers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:choa-journal"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:choa",
+      "id": "company:choa#offers#contact_point:choa-exhibitor",
+      "rel": "offers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:choa-exhibitor"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:visoa",
+      "id": "company:visoa#offers#contact_point:visoa-directory",
+      "rel": "offers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:visoa-directory"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "company:bcstratatech",
+      "id": "company:bcstratatech#offers#contact_point:bcstratatech-stage",
+      "rel": "offers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:bcstratatech-stage"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "contact_point:choa-membership",
+      "id": "contact_point:choa-membership#reached_via#person:tony-gioventu",
+      "rel": "reached_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "person:tony-gioventu"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "contact_point:choa-journal",
+      "id": "contact_point:choa-journal#reached_via#person:tony-gioventu",
+      "rel": "reached_via",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "person:tony-gioventu"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:stratapress",
+      "id": "product:stratapress#listed_in#contact_point:visoa-directory",
+      "rel": "listed_in",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:visoa-directory"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:managestrata",
+      "id": "product:managestrata#missing_from#contact_point:visoa-directory",
+      "rel": "missing_from",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:visoa-directory"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "person:sean-jordan",
+      "id": "person:sean-jordan#appeared_on#contact_point:bcstratatech-stage",
+      "rel": "appeared_on",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "competition/11-voc-intel.md"
+        }
+      ],
+      "to": "contact_point:bcstratatech-stage"
+    },
+    {
+      "confidence": "confirmed",
+      "from": "product:oncallstrata",
+      "id": "product:oncallstrata#adjacent_to#product:managestrata",
+      "rel": "adjacent_to",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:managestrata"
+    },
+    {
+      "confidence": "likely",
+      "from": "product:quotesaver",
+      "id": "product:quotesaver#adjacent_to#product:managestrata",
+      "rel": "adjacent_to",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:managestrata"
+    },
+    {
+      "confidence": "likely",
+      "from": "product:composegtm",
+      "id": "product:composegtm#powers#product:managestrata",
+      "rel": "powers",
+      "sources": [
+        {
+          "kind": "default",
+          "reference": "osint/09-spider.md"
+        }
+      ],
+      "to": "product:managestrata"
+    }
+  ],
+  "nodes": [
+    {
+      "attrs": {
+        "note": "membership + Journal + exhibitor floor (no software vendor currently)",
+        "rank": 4
+      },
+      "id": "channel:choa",
+      "label": "CHOA partnership",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "DEAD on the math: ~$2,500 CAC vs ~$1,188/yr revenue",
+        "rank": 6
+      },
+      "id": "channel:direct-mail",
+      "label": "Direct mail",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "~80% of BC stratas are small and self-managed; fear of 'doing it wrong' is the emotion",
+        "rank": 3
+      },
+      "id": "channel:founder-outbound",
+      "label": "Founder outbound to self-managed",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "coopetition tension — handle carefully; transparency-wedge small shops unclaimed",
+        "rank": 5
+      },
+      "id": "channel:manager-partnerships",
+      "label": "Manager partnerships",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "capped test only",
+        "rank": 7
+      },
+      "id": "channel:paid-search",
+      "label": "Paid search",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "tight gossipy treasurer networks; ask at peak satisfaction (post-AGM)",
+        "rank": 2
+      },
+      "id": "channel:referrals",
+      "label": "Referrals",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "note": "machine already built (3,455 pages, 19k registry, daily blog); grade it, don't rebuild it",
+        "rank": 1
+      },
+      "id": "channel:seo-content",
+      "label": "SEO / content",
+      "layer": "market",
+      "node_type": "channel"
+    },
+    {
+      "attrs": {
+        "kind": "strata-tech video platform (Property Flute Ltd / VISOA-adjacent)"
+      },
+      "id": "company:bcstratatech",
+      "label": "BCStrataTech.io",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "audience": "professional / property-manager channel"
+      },
+      "id": "company:cci-bc",
+      "label": "CCI BC (Canadian Condominium Institute, BC chapter)",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "events": "townhalls Prince George 2026-10-31, Abbotsford 2026-11-26",
+        "exec_director": "Tony Gioventu",
+        "kind": "consumer non-profit",
+        "offices": [
+          "New Westminster",
+          "Victoria",
+          "Kelowna",
+          "Interior",
+          "North"
+        ]
+      },
+      "id": "company:choa",
+      "label": "CHOA (Condominium Home Owners Association of BC)",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "corporate_verification": "asserted only — no open-data trace; BC registry is paid-only",
+        "external_clients": "none verified",
+        "location": "Downtown Vancouver, BC",
+        "phone": "+1-236-706-0404",
+        "reality": "one-person micro-studio in agency clothing",
+        "since": "site live 2025-01",
+        "url": "https://embedai.team"
+      },
+      "id": "company:embed-ai",
+      "label": "Embed AI Solutions, Ltd.",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "home": "side chat 'Growth Agency — ManageStrata play'",
+        "prospect_1": "ManageStrata.ca",
+        "status": "forming 2026-10-10"
+      },
+      "id": "company:growth-agency",
+      "label": "Growth agency (Zack + Lucidota)",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "ceo": "Thomas Beattie",
+        "location": "Vancouver",
+        "url": "https://octoai.com"
+      },
+      "id": "company:octoai",
+      "label": "OctoAI Technologies Corp",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "founded": 2015,
+        "founders": [
+          "Sean Jordan",
+          "Paul Vanderzee"
+        ]
+      },
+      "id": "company:stratapress-co",
+      "label": "Simple Strata Solutions Inc",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "has": "business directory (StrataPress listed; ManageStrata not observed)"
+      },
+      "id": "company:visoa",
+      "label": "VISOA (Vancouver Island Strata Owners Association)",
+      "layer": "jurisdictional",
+      "node_type": "company"
+    },
+    {
+      "attrs": {
+        "note": "Sean Jordan presented the StrataPress portal there — same stage, same audience"
+      },
+      "id": "contact_point:bcstratatech-stage",
+      "label": "BCStrataTech.io founder video slot",
+      "layer": "human",
+      "node_type": "contact_point"
+    },
+    {
+      "attrs": {
+        "note": "no software vendor currently exhibiting — open lane; first SaaS exhibitor gets novelty attention"
+      },
+      "id": "contact_point:choa-exhibitor",
+      "label": "CHOA seminar exhibitor floor",
+      "layer": "human",
+      "node_type": "contact_point"
+    },
+    {
+      "attrs": {
+        "freq": "4×/year",
+        "note": "write 'AI and the Strata Property Act' — don't advertise"
+      },
+      "id": "contact_point:choa-journal",
+      "label": "CHOA Journal article pitch",
+      "layer": "human",
+      "node_type": "contact_point"
+    },
+    {
+      "attrs": {
+        "path": "formal membership class for strata-industry businesses",
+        "via": "Tony Gioventu"
+      },
+      "id": "contact_point:choa-membership",
+      "label": "CHOA business membership",
+      "layer": "human",
+      "node_type": "contact_point"
+    },
+    {
+      "attrs": {
+        "note": "StrataPress listed; ManageStrata not observed — cheapest credibility buy available"
+      },
+      "id": "contact_point:visoa-directory",
+      "label": "VISOA business directory listing",
+      "layer": "human",
+      "node_type": "contact_point"
+    },
+    {
+      "attrs": {
+        "note": "zero AI strings in public JS bundles; differentiation = prompts + evals + legislative data"
+      },
+      "id": "finding:ai-no-moat",
+      "label": "AI entirely server-side LLM calls; no inference moat",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "attribution": "LIKELY founder alt",
+        "note": "a growth partner inherits this risk; must stop or be disclosed",
+        "status": "UNCONFIRMED"
+      },
+      "id": "finding:alt-liability",
+      "label": "Undisclosed promo account = Reddit ToS liability",
+      "layer": "human",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "detail": "one wrong arrears demand against a named neighbor; human-approval gate is foreseeable rubber-stamping by non-expert volunteers",
+        "severity": "high"
+      },
+      "id": "finding:collections-risk",
+      "label": "Collections agent = defamation/privacy exposure risk",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "high urgency, low retention — capture with a paid module, earn the subscription with the record"
+      },
+      "id": "finding:depreciation-deadline",
+      "label": "Depreciation-report deadline July 2027",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "ToS disclaimer contradicts marketing; won't survive first missed-deadline dispute",
+        "severity": "medium"
+      },
+      "id": "finding:disclaimer-tension",
+      "label": "'Not legal advice' vs 'watches statutory deadlines'",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "asymmetric wedge StrataPress CANNOT copy — they profit from per-access doc fees",
+        "source": "Condo Clear Services via REMI Network 2026"
+      },
+      "id": "finding:doc-pain",
+      "label": "95% incomplete doc packages; $500–600 rush fees",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "implication": "attention split across portfolio; any partnership must ring-fence his time in writing"
+      },
+      "id": "finding:factory-cadence",
+      "label": "9 products in 8 months (~1/month)",
+      "layer": "human",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "'paying customers' never quantified, never inflated; no fake testimonials/reviews/press found anywhere"
+      },
+      "id": "finding:honest-traction",
+      "label": "No fabricated metrics — honesty is itself a signal",
+      "layer": "human",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "no meetups/talks/Product Hunt/Indie Hackers; leverage = channels he never touched (partnerships, paid, community, press)"
+      },
+      "id": "finding:invisible-scene",
+      "label": "Invisible in BC AI community",
+      "layer": "human",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "detail": "?error= renders into red alert banner, ?message= into green status banner, both server-side on the password page; React text children (framework-escaped); ?next= carried as page prop, post-login redirect unverified",
+        "measured": "2026-10-10, benign marker",
+        "severity": "LOW as XSS / MEDIUM as phishing-text primitive"
+      },
+      "id": "finding:login-sink",
+      "label": "Reflected ?error=/?message= text on login page",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "confidence": "plausible (modeled)",
+        "detail": "~$0.04/AI action vs $19.80 minimum tier with 1,000-action allowance; pricing punishes success",
+        "severity": "high"
+      },
+      "id": "finding:margin-inversion",
+      "label": "Small tier goes margin-negative with usage",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "SPF exists via GoDaddy relay; customers are money-handling strata councils",
+        "severity": "medium"
+      },
+      "id": "finding:no-dmarc",
+      "label": "No DMARC — @managestrata.ca spoofable",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "marks": "ManageStrata, SearchStrata, Embed AI Solutions, BookedUp, SellOrNotSell",
+        "note": "descriptive marks are weak anyway; cheapest credibility purchase: ~$350/class at CIPO"
+      },
+      "id": "finding:no-trademarks",
+      "label": "Zero trademarks filed (CIPO/USPTO)",
+      "layer": "jurisdictional",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "implication": "negotiating from weakness",
+        "posts": 3,
+        "since": "2026-04"
+      },
+      "id": "finding:partner-6mo",
+      "label": "Partner-seeking 6 months, no takers",
+      "layer": "human",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "detail": "25 units: $99/mo vs $26–$69; 100 units: $259/mo vs $50–$119 (8 competitors)",
+        "severity": "high"
+      },
+      "id": "finding:pricing-2-5x",
+      "label": "ManageStrata priced 2–5× above market",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "June: $19/$49/$129+ flat → October: $3.96/unit; iterates fast — will act on pricing math"
+      },
+      "id": "finding:pricing-pivot",
+      "label": "Pivoted pricing within 4 months (flat → per-unit)",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "composition": "public-record assembly + user uploads",
+        "note": "rebuildable by a rival with enough scraping labor; only asset costing real labor to reproduce",
+        "verdict": "PLAUSIBLE"
+      },
+      "id": "finding:registry-asset",
+      "label": "19,000+ building registry = the real moat",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "confidence": "speculative — best single diligence question in the file",
+        "note": "he publicly warned another builder that BC Assessment ToS forbids scraping (2026-05-27)"
+      },
+      "id": "finding:registry-provenance-q",
+      "label": "Registry data provenance is an open diligence question",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "2024 prior owners (Wayback); chain-of-title diligence item"
+      },
+      "id": "finding:secondhand-domains",
+      "label": "searchstrata.com + bookedup.ca are second-hand domains",
+      "layer": "jurisdictional",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "detail": "$15/unit/yr self-managed; managers $0 (doc-fee revenue)",
+        "severity": "high"
+      },
+      "id": "finding:stratapress-undercut",
+      "label": "StrataPress: ~$31/mo vs $99/mo at 25 units",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "detail": "IG 65 followers (1–3 likes/post), FB 1 follower; only founder-authored Reddit mentions exist"
+      },
+      "id": "finding:traction-thin",
+      "label": "Traction real but tiny; zero organic buzz",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "kind": "opportunity",
+        "note": "first mover takes the 'career-risk insurance' positioning"
+      },
+      "id": "finding:trust-gap",
+      "label": "No bus-factor/trust page — unclaimed by the entire category",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "OctoAI CEO Thomas Beattie listed on StrataPress about page; StrataPress invested in an AI company (likely OctoAI)"
+      },
+      "id": "finding:two-front-war",
+      "label": "Two-front incumbent war: OctoAI + StrataPress allied",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "could be Vercel edge routing; needs a receipt before it becomes a question",
+        "status": "UNVERIFIED"
+      },
+      "id": "finding:us-edge-vs-ca-claim",
+      "label": "Edge observed iad1 vs 'data stays in Canada' claim",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "any XSS anywhere exfiltrates anywhere; wildcard *.supabase.co in connect/img",
+        "severity": "medium"
+      },
+      "id": "finding:weak-csp",
+      "label": "CSP allows unsafe-inline + unsafe-eval, incl. login page",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "note": "every inbound channel is owned (SEO, Reddit, YouTube); nobody publicly vouches for the products"
+      },
+      "id": "finding:zero-backlinks",
+      "label": "Zero third-party backlinks, zero press",
+      "layer": "technical",
+      "node_type": "finding"
+    },
+    {
+      "attrs": {
+        "background": "product/engineering/analytics/marketing generalist",
+        "confidence": "confirmed",
+        "legal_name": null,
+        "location": "Vancouver, BC",
+        "negotiating_posture": "weak",
+        "partner_seeking_since": "2026-04",
+        "prior": [
+          "Singapore",
+          "Hong Kong",
+          "London"
+        ],
+        "reddit": "u/searchstrata"
+      },
+      "id": "person:founder",
+      "label": "ManageStrata founder (u/searchstrata)",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "role": "Groundbreaking Strata; co-host of 'Strata Unscripted' podcast with Thomas Beattie"
+      },
+      "id": "person:katharine-olson",
+      "label": "Katharine Olson",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "background": "programmer/designer; answered a Craigslist ad",
+        "role": "Co-founder, StrataPress"
+      },
+      "id": "person:paul-vanderzee",
+      "label": "Paul Vanderzee",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "attribution": "LIKELY founder alt",
+        "notes": "job-loss confession Mar 2026; promos synced to launches; Russian speaker; TN-visa threads",
+        "risk": "Reddit ToS — undisclosed self-promotion",
+        "status": "UNCONFIRMED"
+      },
+      "id": "person:promo-acct",
+      "label": "u/Secret-Purchase-1619 (possible promo alt)",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "background": "president of 3 strata councils over 15 yrs; ran a Victoria strata remotely from Las Vegas",
+        "email": "info@stratapress.com",
+        "phone": "250-412-6595",
+        "role": "Founder/CEO, StrataPress"
+      },
+      "id": "person:sean-jordan",
+      "label": "Sean Jordan",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "background": "UBC BComm Finance; ex Simple Strata Solutions / StrataPress",
+        "role": "CEO, OctoAI Technologies Corp"
+      },
+      "id": "person:thomas-beattie",
+      "label": "Thomas Beattie",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "email": "tony@choa.bc.ca",
+        "phone": "604-584-2462",
+        "role": "Executive Director, CHOA"
+      },
+      "id": "person:tony-gioventu",
+      "label": "Tony Gioventu",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "note": "holds the no-contact boundary",
+        "role": "principal, growth agency"
+      },
+      "id": "person:zack",
+      "label": "Zack (agency principal)",
+      "layer": "human",
+      "node_type": "person"
+    },
+    {
+      "attrs": {
+        "claims": "5,673 artists",
+        "launched": "2026-06",
+        "url": "https://artisthere.ca",
+        "what": "Vancouver live-event/artist discovery map"
+      },
+      "id": "product:artisthere",
+      "label": "ArtistHere",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "domain": "second-hand (2024 prior owner)",
+        "launched": "2026-06",
+        "pricing": "$750–2,500/mo",
+        "url": "https://bookedup.ca",
+        "what": "AEO — 'does AI recommend your business?'"
+      },
+      "id": "product:bookedup",
+      "label": "BookedUp",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "launched": "2026-03",
+        "note": "almost certainly his productized 'own go-to-market tool'",
+        "url": "https://composegtm.com",
+        "what": "AI marketing-team product (budget + description → 12-week GTM plan); free to start"
+      },
+      "id": "product:composegtm",
+      "label": "ComposeGTM",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "praised_for": "simplicity, human support, urgent-notice delivery",
+        "pricing": "$50/mo",
+        "rating": "5.0/5 SourceForge"
+      },
+      "id": "product:condo-control",
+      "label": "Condo Control",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "pricing": "$150/mo per user"
+      },
+      "id": "product:condo-manager",
+      "label": "Condo Manager",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "pricing": "$50/mo"
+      },
+      "id": "product:condocommunities",
+      "label": "CondoCommunities",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "launched": "2026-08",
+        "note": "personal — his daughter is a user (his own Reddit comment)",
+        "url": "https://dailyacademy.ca",
+        "what": "kids K-5 learning"
+      },
+      "id": "product:dailyacademy",
+      "label": "DailyAcademy",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "tenure": "7 years",
+        "url": "https://elireport.com",
+        "vendor": "OctoAI",
+        "what": "automated condo/strata document review for realtors/buyers/managers"
+      },
+      "id": "product:eli-report",
+      "label": "Eli Report",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "note": "aggregators show stale $19/mo — live page rules",
+        "pricing": "$26/mo (1–30 units); $299 setup; 30-day trial",
+        "url": "https://www.estrata.ca/pricing"
+      },
+      "id": "product:estrata",
+      "label": "eStrata",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "ai": "5 named agents (Compliance, Collections, Maintenance Triage, Vendor Compliance, Budget Watch); server-side LLM; human-approval-gated",
+        "buyers": [
+          "strata councils",
+          "self-managed buildings",
+          "property managers"
+        ],
+        "launched": "2026-06",
+        "pricing": "Free ≤4 units; Council $3.96/unit/mo ($19.80 min); Manager custom",
+        "stack": "Next.js / Vercel / Supabase / Stripe Checkout / Cloudflare Turnstile",
+        "status": "flagship; agency prospect #1",
+        "url": "https://managestrata.ca"
+      },
+      "id": "product:managestrata",
+      "label": "ManageStrata",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "pricing": "$0.79/unit/mo (≤100 units); free version + trial"
+      },
+      "id": "product:neigbrs",
+      "label": "Neigbrs (Vinteum)",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "launched": "2026-09-24",
+        "note": "16 days old at check; directly adjacent to ManageStrata maintenance workflows",
+        "url": "https://oncallstrata.ca",
+        "what": "licensed after-hours trades directory for BC strata"
+      },
+      "id": "product:oncallstrata",
+      "label": "OnCallStrata",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "launched": "2026-09",
+        "url": "https://quotesaver.ca",
+        "what": "renovation-quote price intelligence (Canada); same document-in/cited-verdict-out playbook"
+      },
+      "id": "product:quotesaver",
+      "label": "QuoteSaver",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "asset": "19,000+ building registry (BC)",
+        "auth": "Clerk (accounts/clerk subdomains)",
+        "launched": "2026-02",
+        "pricing": "Free / Pro $29/mo / Agent $79/mo / one-building $14.99",
+        "url": "https://searchstrata.com",
+        "what": "AI strata-document analysis for buyers"
+      },
+      "id": "product:searchstrata",
+      "label": "SearchStrata",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "launched": "2026-04",
+        "url": "https://sellornotsell.com",
+        "what": "sell-vs-hold AI decisions"
+      },
+      "id": "product:sellornotsell",
+      "label": "SellOrNotSell",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "ai": "coming soon — invested directly in an AI company",
+        "bookkeeping": "expanding into self-managed bookkeeping",
+        "founded": 2015,
+        "moving": "relocating back to Vancouver 2026",
+        "pricing": "self-managed $15/unit/yr (1-yr) / $10/unit/yr (3-yr); property managers $0 (doc-fee revenue)",
+        "scale": "1,900+ corps · 50,000+ users · 400,000+ docs",
+        "thesis": "corporations own their data (direct collision with ManageStrata's wedge)",
+        "url": "https://stratapress.com",
+        "vendor": "Simple Strata Solutions Inc"
+      },
+      "id": "product:stratapress",
+      "label": "StrataPress",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "note": "aggregators show stale $899/yr — live page rules",
+        "pricing": "$119/mo billed annually",
+        "url": "https://stratomat.ca/pricing/"
+      },
+      "id": "product:stratomat",
+      "label": "Stratomat",
+      "layer": "technical",
+      "node_type": "product"
+    },
+    {
+      "attrs": {
+        "pricing": "$69/mo flat"
+      },
+      "id": "product:togondo",
+      "label": "Togondo",
+      "layer": "technical",
+      "node_type": "product"
+    }
+  ]
+}

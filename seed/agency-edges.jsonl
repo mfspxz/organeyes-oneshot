@@ -1,0 +1,88 @@
+{"from": "person:founder", "to": "company:embed-ai", "rel": "owns", "attrs": {"source": "osint/05-osint.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:managestrata", "rel": "owns", "attrs": {"source": "infra/07-infra.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:searchstrata", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:sellornotsell", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:composegtm", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:artisthere", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:dailyacademy", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:quotesaver", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:oncallstrata", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "product:bookedup", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "person:sean-jordan", "to": "company:stratapress-co", "rel": "founded", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "person:paul-vanderzee", "to": "company:stratapress-co", "rel": "cofounded", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "company:stratapress-co", "to": "product:stratapress", "rel": "owns", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "person:thomas-beattie", "to": "company:octoai", "rel": "leads", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "CEO"}}
+{"from": "company:octoai", "to": "product:eli-report", "rel": "owns", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "person:thomas-beattie", "to": "company:stratapress-co", "rel": "affiliated_with", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "listed on stratapress.com/about as team member"}}
+{"from": "company:stratapress-co", "to": "company:octoai", "rel": "invested_in", "attrs": {"source": "osint/09-spider.md", "confidence": "likely", "note": "Portfolio.YVR: StrataPress 'investing directly in an AI technology company' (unnamed); likely OctoAI"}}
+{"from": "person:promo-acct", "to": "person:founder", "rel": "likely_alt_of", "attrs": {"source": "osint/05-osint.md+osint/09-spider.md", "confidence": "likely", "note": "Metro Vancouver, immigration background, job-loss Mar 2026, promos synced to launches; UNCONFIRMED"}}
+{"from": "person:katharine-olson", "to": "person:thomas-beattie", "rel": "affiliated_with", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "co-host 'Strata Unscripted' podcast"}}
+{"from": "person:tony-gioventu", "to": "company:choa", "rel": "leads", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed", "note": "Executive Director"}}
+{"from": "person:zack", "to": "company:growth-agency", "rel": "operates", "attrs": {"source": "MEMORY.md", "confidence": "confirmed"}}
+{"from": "company:growth-agency", "to": "product:managestrata", "rel": "prospecting", "attrs": {"source": "MEMORY.md", "confidence": "confirmed", "note": "prospect #1; status prep-only — NO contact until Zack orders it (BOUNDARY.md)"}}
+{"from": "product:managestrata", "to": "product:stratapress", "rel": "competes_with", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:estrata", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:togondo", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:condo-control", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:condocommunities", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:stratomat", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:condo-manager", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "product:neigbrs", "rel": "competes_with", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:searchstrata", "to": "product:eli-report", "rel": "competes_with", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "buyer-side document intelligence head-on collision"}}
+{"from": "product:stratapress", "to": "product:managestrata", "rel": "threatens", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed", "note": "same data-ownership thesis, 10-yr head start, 1/3 price, moving into AI + bookkeeping"}}
+{"from": "product:eli-report", "to": "product:searchstrata", "rel": "threatens", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "7-year head start, realtor distribution, AISIX climate data"}}
+{"from": "product:managestrata", "to": "finding:pricing-2-5x", "rel": "has_finding", "attrs": {"source": "feedback/04-feedback.md+competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:margin-inversion", "rel": "has_finding", "attrs": {"source": "teardown/06-teardown.md", "confidence": "plausible", "note": "modeled ~$0.04/action; not confirmed with founder"}}
+{"from": "person:founder", "to": "finding:partner-6mo", "rel": "has_finding", "attrs": {"source": "osint/05-osint.md+osint/12-traction.md", "confidence": "confirmed"}}
+{"from": "person:founder", "to": "finding:factory-cadence", "rel": "has_finding", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "product:searchstrata", "to": "finding:registry-asset", "rel": "has_finding", "attrs": {"source": "infra/07-infra.md+osint/10-legitimacy.md", "confidence": "plausible"}}
+{"from": "product:searchstrata", "to": "finding:registry-provenance-q", "rel": "has_finding", "attrs": {"source": "osint/12-traction.md", "confidence": "speculative", "note": "best single diligence question in the file"}}
+{"from": "company:embed-ai", "to": "finding:no-trademarks", "rel": "has_finding", "attrs": {"source": "osint/13-ip-corporate.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:zero-backlinks", "rel": "has_finding", "attrs": {"source": "osint/13-ip-corporate.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:login-sink", "rel": "has_finding", "attrs": {"source": "security/03-security.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:no-dmarc", "rel": "has_finding", "attrs": {"source": "security/03-security.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:weak-csp", "rel": "has_finding", "attrs": {"source": "security/03-security.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:trust-gap", "rel": "has_finding", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:collections-risk", "rel": "has_finding", "attrs": {"source": "teardown/06-teardown.md", "confidence": "argued"}}
+{"from": "product:managestrata", "to": "finding:disclaimer-tension", "rel": "has_finding", "attrs": {"source": "teardown/06-teardown.md", "confidence": "confirmed"}}
+{"from": "person:founder", "to": "finding:alt-liability", "rel": "has_finding", "attrs": {"source": "osint/05-osint.md+osint/09-spider.md", "confidence": "likely", "note": "attribution UNCONFIRMED"}}
+{"from": "product:managestrata", "to": "finding:traction-thin", "rel": "has_finding", "attrs": {"source": "osint/10-legitimacy.md", "confidence": "confirmed"}}
+{"from": "person:founder", "to": "finding:honest-traction", "rel": "has_finding", "attrs": {"source": "osint/10-legitimacy.md", "confidence": "confirmed"}}
+{"from": "product:stratapress", "to": "finding:stratapress-undercut", "rel": "has_finding", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:two-front-war", "rel": "has_finding", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:doc-pain", "rel": "has_finding", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "asymmetric wedge StrataPress cannot copy"}}
+{"from": "product:managestrata", "to": "finding:depreciation-deadline", "rel": "has_finding", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "paid-module capture opportunity"}}
+{"from": "product:managestrata", "to": "finding:ai-no-moat", "rel": "has_finding", "attrs": {"source": "teardown/06-teardown.md+frontend/02-frontend-re.md", "confidence": "confirmed"}}
+{"from": "company:embed-ai", "to": "finding:secondhand-domains", "rel": "has_finding", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "person:founder", "to": "finding:invisible-scene", "rel": "has_finding", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:pricing-pivot", "rel": "has_finding", "attrs": {"source": "infra/07-infra.md+osint/12-traction.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "finding:us-edge-vs-ca-claim", "rel": "has_finding", "attrs": {"source": "frontend/02-frontend-re.md", "confidence": "unverified"}}
+{"from": "finding:partner-6mo", "to": "finding:honest-traction", "rel": "supports", "attrs": {"source": "osint/10-legitimacy.md", "confidence": "confirmed", "note": "weak position + honesty = leverage, not red flag"}}
+{"from": "finding:disclaimer-tension", "to": "finding:collections-risk", "rel": "amplifies", "attrs": {"source": "teardown/06-teardown.md", "confidence": "argued"}}
+{"from": "finding:no-dmarc", "to": "finding:login-sink", "rel": "amplifies", "attrs": {"source": "security/03-security.md", "confidence": "confirmed", "note": "phishing-text primitive + spoofable email = credible lure kit"}}
+{"from": "finding:weak-csp", "to": "finding:login-sink", "rel": "amplifies", "attrs": {"source": "security/03-security.md", "confidence": "confirmed", "note": "no safety net if any XSS primitive appears"}}
+{"from": "finding:stratapress-undercut", "to": "finding:pricing-2-5x", "rel": "evidences", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "finding:two-front-war", "to": "finding:stratapress-undercut", "rel": "includes", "attrs": {"source": "osint/09-spider.md+competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "finding:registry-provenance-q", "to": "finding:registry-asset", "rel": "questions", "attrs": {"source": "osint/12-traction.md", "confidence": "speculative"}}
+{"from": "product:managestrata", "to": "channel:seo-content", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 1"}}
+{"from": "product:managestrata", "to": "channel:referrals", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 2"}}
+{"from": "product:managestrata", "to": "channel:founder-outbound", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 3"}}
+{"from": "product:managestrata", "to": "channel:choa", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 4"}}
+{"from": "product:managestrata", "to": "channel:manager-partnerships", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 5; coopetition tension"}}
+{"from": "product:managestrata", "to": "channel:direct-mail", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 6 — dead on the math"}}
+{"from": "product:managestrata", "to": "channel:paid-search", "rel": "acquires_via", "attrs": {"source": "feedback/04-feedback.md", "confidence": "confirmed", "note": "rank 7 — capped test only"}}
+{"from": "finding:doc-pain", "to": "channel:seo-content", "rel": "suggests", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed", "note": "free document-health-check wedge"}}
+{"from": "finding:trust-gap", "to": "channel:choa", "rel": "suggests", "attrs": {"source": "feedback/04-feedback.md+competition/11-voc-intel.md", "confidence": "confirmed", "note": "trust page + CHOA credibility stack"}}
+{"from": "company:choa", "to": "contact_point:choa-membership", "rel": "offers", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "company:choa", "to": "contact_point:choa-journal", "rel": "offers", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "company:choa", "to": "contact_point:choa-exhibitor", "rel": "offers", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "company:visoa", "to": "contact_point:visoa-directory", "rel": "offers", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "company:bcstratatech", "to": "contact_point:bcstratatech-stage", "rel": "offers", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "contact_point:choa-membership", "to": "person:tony-gioventu", "rel": "reached_via", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "contact_point:choa-journal", "to": "person:tony-gioventu", "rel": "reached_via", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:stratapress", "to": "contact_point:visoa-directory", "rel": "listed_in", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:managestrata", "to": "contact_point:visoa-directory", "rel": "missing_from", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed", "note": "cheapest credibility buy available"}}
+{"from": "person:sean-jordan", "to": "contact_point:bcstratatech-stage", "rel": "appeared_on", "attrs": {"source": "competition/11-voc-intel.md", "confidence": "confirmed"}}
+{"from": "product:oncallstrata", "to": "product:managestrata", "rel": "adjacent_to", "attrs": {"source": "osint/09-spider.md", "confidence": "confirmed", "note": "cross-sell scaffolding on maintenance workflows"}}
+{"from": "product:quotesaver", "to": "product:managestrata", "rel": "adjacent_to", "attrs": {"source": "osint/09-spider.md", "confidence": "likely", "note": "same playbook, adjacent workflows"}}
+{"from": "product:composegtm", "to": "product:managestrata", "rel": "powers", "attrs": {"source": "osint/09-spider.md", "confidence": "likely", "note": "his GTM tool drives the SEO machine"}}
